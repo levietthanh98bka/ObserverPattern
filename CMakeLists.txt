@@ -7,8 +7,8 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 
 set(SOURCES
     main.cpp
-    AppA.cpp
-    AppB.cpp
+    AppMusic.cpp
+    AppVideo.cpp
     AudioService.cpp
 )
 
